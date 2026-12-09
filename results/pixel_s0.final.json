@@ -1,0 +1,20 @@
+{
+ "variant": "pixel",
+ "tag": "pixel_s0",
+ "seed": 0,
+ "params": 11054592,
+ "trunk_params": 10626048,
+ "T_positions": 342,
+ "batch": 32,
+ "mpositions": 150.0,
+ "train_minutes": 54.46238795916239,
+ "steps": 13707,
+ "bytes_seen": 450028224,
+ "pos_per_s": 45906.11784916034,
+ "bytes_per_s": 137718.35354748103,
+ "peak_vram_gb": 1.8053255081176758,
+ "val_bpb": 2.4569377813750264,
+ "test_bpb": 2.4136528113320996,
+ "test_bytes_scored": 4999698,
+ "epochs": 5.0003136
+}

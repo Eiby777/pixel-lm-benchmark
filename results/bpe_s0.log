@@ -1,0 +1,25 @@
+[bpe_s0] T=318 positions, window=319 elems, params=13.89M (trunk 10.63M)
+[bpe_s0] step 738 t=86s bytes=24M val_bpb=1.9512 pos/s=87601 bytes/s=282204
+[bpe_s0] step 1475 t=274s bytes=48M val_bpb=1.7280 pos/s=54832 bytes/s=176639
+[bpe_s0] step 2212 t=526s bytes=73M val_bpb=1.5909 pos/s=42783 bytes/s=137823
+[bpe_s0] step 2949 t=793s bytes=97M val_bpb=1.5320 pos/s=37842 bytes/s=121905
+[bpe_s0] step 3686 t=1053s bytes=121M val_bpb=1.4898 pos/s=35635 bytes/s=114795
+[bpe_s0] step 4423 t=1301s bytes=145M val_bpb=1.4596 pos/s=34604 bytes/s=111475
+[bpe_s0] step 5160 t=1553s bytes=169M val_bpb=1.4378 pos/s=33820 bytes/s=108951
+[bpe_s0] T=318 positions, window=319 elems, params=13.89M (trunk 10.63M)
+W1209 10:39:36.403000 43586 torch/_inductor/utils.py:1717] [0/0] Not enough SMs to use max_autotune_gemm mode
+[bpe_s0] RESUMED at step 5310, 54.0M positions
+[bpe_s0] step 5897 t=1639s bytes=193M val_bpb=1.4200 pos/s=36620 bytes/s=117971
+[bpe_s0] step 6634 t=1688s bytes=217M val_bpb=1.3983 pos/s=39996 bytes/s=128846
+[bpe_s0] step 7371 t=1740s bytes=242M val_bpb=1.3843 pos/s=43113 bytes/s=138885
+[bpe_s0] step 8108 t=1807s bytes=266M val_bpb=1.3715 pos/s=45651 bytes/s=147064
+[bpe_s0] step 8845 t=1889s bytes=290M val_bpb=1.3567 pos/s=47653 bytes/s=153513
+[bpe_s0] step 9582 t=1994s bytes=314M val_bpb=1.3485 pos/s=48895 bytes/s=157512
+[bpe_s0] step 10319 t=2123s bytes=338M val_bpb=1.3365 pos/s=49450 bytes/s=159301
+[bpe_s0] step 11056 t=2271s bytes=362M val_bpb=1.3250 pos/s=49534 bytes/s=159570
+[bpe_s0] step 11793 t=2432s bytes=387M val_bpb=1.3180 pos/s=49344 bytes/s=158959
+[bpe_s0] step 12530 t=2607s bytes=411M val_bpb=1.3117 pos/s=48900 bytes/s=157528
+[bpe_s0] step 13267 t=2795s bytes=435M val_bpb=1.3057 pos/s=48306 bytes/s=155614
+[bpe_s0] step 14004 t=2992s bytes=459M val_bpb=1.3022 pos/s=47623 bytes/s=153415
+[bpe_s0] step 14741 t=3204s bytes=483M val_bpb=1.2996 pos/s=46822 bytes/s=150834
+FINAL {"variant": "bpe", "tag": "bpe_s0", "seed": 0, "params": 13894656, "trunk_params": 10626048, "T_positions": 318, "batch": 32, "mpositions": 150.0, "train_minutes": 53.3957138299942, "steps": 14741, "bytes_seen": 483231931, "pos_per_s": 46821.6158315618, "bytes_per_s": 150833.55859063164, "peak_vram_gb": 1.4608244895935059, "val_bpb": 1.2882450364497737, "test_bpb": 1.283769341506484, "test_bytes_scored": 4998828, "epochs": 5.369243686976687}

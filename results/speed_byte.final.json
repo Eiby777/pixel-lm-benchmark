@@ -1,0 +1,20 @@
+{
+ "variant": "byte",
+ "tag": "speed_byte",
+ "seed": 0,
+ "params": 11118336,
+ "trunk_params": 10626048,
+ "T_positions": 1024,
+ "batch": 32,
+ "mpositions": 6.0,
+ "train_minutes": 0.5750972588857015,
+ "steps": 184,
+ "bytes_seen": 6029312,
+ "pos_per_s": 174733.11127936546,
+ "bytes_per_s": 174733.11127936546,
+ "peak_vram_gb": 3.562953472137451,
+ "val_bpb": 3.8712712665253988,
+ "test_bpb": 3.878502257564664,
+ "test_bytes_scored": 4999168,
+ "epochs": 0.06699235555555555
+}

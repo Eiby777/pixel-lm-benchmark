@@ -1,0 +1,22 @@
+[pixel_ar_s0] T=342 positions, window=1029 elems, params=12.09M (trunk 10.63M)
+[pixel_ar_s0] step 686 t=64s bytes=23M val_bpb=2.6246 pos/s=116923 bytes/s=350768
+[pixel_ar_s0] step 1371 t=174s bytes=45M val_bpb=2.2218 pos/s=86201 bytes/s=258603
+[pixel_ar_s0] step 2056 t=320s bytes=68M val_bpb=2.0100 pos/s=70343 bytes/s=211028
+[pixel_ar_s0] step 2742 t=490s bytes=90M val_bpb=1.8806 pos/s=61241 bytes/s=183723
+[pixel_ar_s0] step 3427 t=668s bytes=113M val_bpb=1.8004 pos/s=56113 bytes/s=168339
+[pixel_ar_s0] step 4112 t=846s bytes=135M val_bpb=1.7505 pos/s=53163 bytes/s=159490
+[pixel_ar_s0] step 4798 t=1024s bytes=158M val_bpb=1.7129 pos/s=51282 bytes/s=153845
+[pixel_ar_s0] step 5483 t=1183s bytes=180M val_bpb=1.6835 pos/s=50704 bytes/s=152112
+[pixel_ar_s0] step 6168 t=1350s bytes=203M val_bpb=1.6561 pos/s=50017 bytes/s=150051
+[pixel_ar_s0] step 6854 t=1521s bytes=225M val_bpb=1.6358 pos/s=49331 bytes/s=147994
+[pixel_ar_s0] step 7539 t=1704s bytes=248M val_bpb=1.6145 pos/s=48408 bytes/s=145223
+[pixel_ar_s0] step 8224 t=2148s bytes=270M val_bpb=1.5953 pos/s=41893 bytes/s=125680
+[pixel_ar_s0] step 8909 t=2320s bytes=293M val_bpb=1.5802 pos/s=42029 bytes/s=126086
+[pixel_ar_s0] step 9595 t=2482s bytes=315M val_bpb=1.5651 pos/s=42307 bytes/s=126922
+[pixel_ar_s0] step 10280 t=2644s bytes=338M val_bpb=1.5510 pos/s=42554 bytes/s=127662
+[pixel_ar_s0] step 10965 t=2805s bytes=360M val_bpb=1.5400 pos/s=42781 bytes/s=128342
+[pixel_ar_s0] step 11651 t=2973s bytes=383M val_bpb=1.5306 pos/s=42888 bytes/s=128665
+[pixel_ar_s0] step 12336 t=3140s bytes=405M val_bpb=1.5224 pos/s=42994 bytes/s=128982
+[pixel_ar_s0] step 13021 t=3330s bytes=428M val_bpb=1.5168 pos/s=42798 bytes/s=128393
+[pixel_ar_s0] step 13707 t=3585s bytes=450M val_bpb=1.5133 pos/s=41847 bytes/s=125542
+FINAL {"variant": "pixel_ar", "tag": "pixel_ar_s0", "seed": 0, "params": 12089472, "trunk_params": 10626048, "T_positions": 342, "batch": 32, "mpositions": 150.0, "train_minutes": 59.74483776092529, "steps": 13707, "bytes_seen": 450028224, "pos_per_s": 41847.24394105174, "bytes_per_s": 125541.7318231552, "peak_vram_gb": 1.93043851852417, "val_bpb": 1.4907591432268419, "test_bpb": 1.4678270046650082, "test_bytes_scored": 4999698, "epochs": 5.0003136}

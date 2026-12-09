@@ -1,0 +1,11 @@
+# dataset (download with the command in README) and generated splits/tokens
+data/
+# model weights and checkpoints (weights are attached to the GitHub release)
+*.pt
+*.ckpt
+*.ckpt.tmp
+# local-only files
+Captura de pantalla*
+post_x.md
+results/*.out
+__pycache__/

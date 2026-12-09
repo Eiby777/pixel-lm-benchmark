@@ -1,0 +1,20 @@
+{
+ "variant": "pixel_ar",
+ "tag": "pixel_ar_s0",
+ "seed": 0,
+ "params": 12089472,
+ "trunk_params": 10626048,
+ "T_positions": 342,
+ "batch": 32,
+ "mpositions": 150.0,
+ "train_minutes": 59.74483776092529,
+ "steps": 13707,
+ "bytes_seen": 450028224,
+ "pos_per_s": 41847.24394105174,
+ "bytes_per_s": 125541.7318231552,
+ "peak_vram_gb": 1.93043851852417,
+ "val_bpb": 1.4907591432268419,
+ "test_bpb": 1.4678270046650082,
+ "test_bytes_scored": 4999698,
+ "epochs": 5.0003136
+}

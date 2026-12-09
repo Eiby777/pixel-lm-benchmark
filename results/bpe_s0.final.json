@@ -1,0 +1,20 @@
+{
+ "variant": "bpe",
+ "tag": "bpe_s0",
+ "seed": 0,
+ "params": 13894656,
+ "trunk_params": 10626048,
+ "T_positions": 318,
+ "batch": 32,
+ "mpositions": 150.0,
+ "train_minutes": 53.3957138299942,
+ "steps": 14741,
+ "bytes_seen": 483231931,
+ "pos_per_s": 46821.6158315618,
+ "bytes_per_s": 150833.55859063164,
+ "peak_vram_gb": 1.4608244895935059,
+ "val_bpb": 1.2882450364497737,
+ "test_bpb": 1.283769341506484,
+ "test_bytes_scored": 4998828,
+ "epochs": 5.369243686976687
+}

@@ -1,0 +1,23 @@
+[byte_s0] T=1024 positions, window=1025 elems, params=11.12M (trunk 10.63M)
+W1209 11:07:47.586000 49415 torch/_inductor/utils.py:1717] [0/0] Not enough SMs to use max_autotune_gemm mode
+[byte_s0] step 229 t=158s bytes=8M val_bpb=3.6102 pos/s=47620 bytes/s=47620
+[byte_s0] step 458 t=325s bytes=15M val_bpb=2.8617 pos/s=46213 bytes/s=46213
+[byte_s0] step 687 t=507s bytes=23M val_bpb=2.2458 pos/s=44380 bytes/s=44380
+[byte_s0] step 916 t=702s bytes=30M val_bpb=1.9741 pos/s=42763 bytes/s=42763
+[byte_s0] step 1145 t=908s bytes=38M val_bpb=1.8555 pos/s=41335 bytes/s=41335
+[byte_s0] step 1374 t=1117s bytes=45M val_bpb=1.7857 pos/s=40298 bytes/s=40298
+[byte_s0] step 1603 t=1346s bytes=53M val_bpb=1.7291 pos/s=39015 bytes/s=39015
+[byte_s0] step 1832 t=1586s bytes=60M val_bpb=1.6929 pos/s=37858 bytes/s=37858
+[byte_s0] step 2060 t=1820s bytes=68M val_bpb=1.6585 pos/s=37095 bytes/s=37095
+[byte_s0] step 2289 t=2029s bytes=75M val_bpb=1.6297 pos/s=36969 bytes/s=36969
+[byte_s0] step 2518 t=2245s bytes=83M val_bpb=1.6046 pos/s=36751 bytes/s=36751
+[byte_s0] step 2747 t=2427s bytes=90M val_bpb=1.5824 pos/s=37092 bytes/s=37092
+[byte_s0] step 2976 t=2574s bytes=98M val_bpb=1.5610 pos/s=37882 bytes/s=37882
+[byte_s0] step 3205 t=2713s bytes=105M val_bpb=1.5464 pos/s=38714 bytes/s=38714
+[byte_s0] step 3434 t=2849s bytes=113M val_bpb=1.5281 pos/s=39494 bytes/s=39494
+[byte_s0] step 3663 t=2988s bytes=120M val_bpb=1.5140 pos/s=40173 bytes/s=40173
+[byte_s0] step 3891 t=3138s bytes=128M val_bpb=1.5050 pos/s=40633 bytes/s=40633
+[byte_s0] step 4120 t=3273s bytes=135M val_bpb=1.4958 pos/s=41243 bytes/s=41243
+[byte_s0] step 4349 t=3408s bytes=143M val_bpb=1.4882 pos/s=41813 bytes/s=41813
+[byte_s0] step 4578 t=3534s bytes=150M val_bpb=1.4849 pos/s=42444 bytes/s=42444
+FINAL {"variant": "byte", "tag": "byte_s0", "seed": 0, "params": 11118336, "trunk_params": 10626048, "T_positions": 1024, "batch": 32, "mpositions": 150.0, "train_minutes": 58.90623868306478, "steps": 4578, "bytes_seen": 150011904, "pos_per_s": 42443.69452023412, "bytes_per_s": 42443.69452023412, "peak_vram_gb": 3.562953472137451, "val_bpb": 1.4559866509437385, "test_bpb": 1.4206206549205422, "test_bytes_scored": 4999168, "epochs": 1.6667989333333333}
